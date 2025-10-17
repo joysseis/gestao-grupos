@@ -1,0 +1,48 @@
+[90m= [39m[
+    {#5570
+      +"[1mname[22m": "[32mmigrations[39m",
+    },
+    {#5573
+      +"[1mname[22m": "[32msqlite_sequence[39m",
+    },
+    {#5574
+      +"[1mname[22m": "[32musers[39m",
+    },
+    {#5575
+      +"[1mname[22m": "[32mpassword_reset_tokens[39m",
+    },
+    {#5576
+      +"[1mname[22m": "[32msessions[39m",
+    },
+    {#5589
+      +"[1mname[22m": "[32mcache[39m",
+    },
+    {#5590
+      +"[1mname[22m": "[32mcache_locks[39m",
+    },
+    {#5591
+      +"[1mname[22m": "[32mjobs[39m",
+    },
+    {#5592
+      +"[1mname[22m": "[32mjob_batches[39m",
+    },
+    {#5593
+      +"[1mname[22m": "[32mfailed_jobs[39m",
+    },
+    {#5594
+      +"[1mname[22m": "[32mbandeiras[39m",
+    },
+    {#5595
+      +"[1mname[22m": "[32mgrupos_economicos[39m",
+    },
+    {#5596
+      +"[1mname[22m": "[32munidades[39m",
+    },
+    {#5597
+      +"[1mname[22m": "[32mauditoria[39m",
+    },
+    {#5598
+      +"[1mname[22m": "[32mcolaboradores[39m",
+    },
+  ]
+
